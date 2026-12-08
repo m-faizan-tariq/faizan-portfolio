@@ -12,6 +12,15 @@ Data Analyst with over seven years of commercial experience across UK transport 
 
 All portfolio content is aligned with the approved two-page UK Master CV. Contact details used are faizantariq44444@gmail.com, the public LinkedIn and GitHub profiles, and the UK location. No home address or confidential employer information is published.
 
+## SEO, structured data & tracking
+
+- Canonical URL, Open Graph/Twitter metadata and a 1200×630 social image point at the GitHub Pages site.
+- schema.org JSON-LD (Person, WebSite, WebPage) declares the factual title "Data Analyst"; the Person `sameAs` array lists only the external LinkedIn and GitHub profiles.
+- `robots.txt` and `sitemap.xml` use the live GitHub Pages URLs.
+- Outbound links use `utm_source=portfolio&utm_medium=website&utm_campaign=jobsearch`.
+- `app.js` captures UTM parameters and fires `cv_download`, `linkedin_click`, `github_click`, `email_click` and `project_expand` events. Analytics is opt-in via `ANALYTICS_CONFIG` (Cloudflare Web Analytics token or GA4 measurement ID); unconfigured means zero network calls.
+- The hero offers the approved two-page CV download: `Muhammad Faizan Tariq CV.pdf`.
+
 ## Sections
 
 | Section | Description |
@@ -23,17 +32,23 @@ All portfolio content is aligned with the approved two-page UK Master CV. Contac
 | Education | MSc Data Science and Analytics (Distinction), NUST, GCU, DPS |
 | Key Skills | BigQuery, Looker Studio, Power BI, SQL Server, SAP, Python, R, Excel |
 | Certifications | Microsoft Azure AI Fundamentals AI-900, SIEMENS PLC |
-| Contact | Email, phone, LinkedIn, GitHub and England, UK location |
+| Contact | Email, LinkedIn, GitHub and England, UK location |
 
 ## Projects
 
-- Predicting and Visualizing House Prices in England and Wales using AI: machine learning and deep learning models using HM Land Registry and Energy Performance Certificate data (Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost).
-- Analysing Bitcoin Price Dynamics using R: statistical analysis of three years of historical Bitcoin data (R, zoo).
+- Predicting and Visualizing House Prices in England and Wales using AI: machine learning and deep learning models using HM Land Registry and Energy Performance Certificate data (Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost). Project Page, GitHub Repo and Final Project Report PDF linked.
+- Analysing Bitcoin Price Dynamics using R: statistical analysis of three years of historical Bitcoin data (R, zoo). Project Page and GitHub Repo linked.
 
 ## Tech Stack
 
-- Frontend: HTML, CSS
-- Hosting: GitHub Pages
+- Frontend: HTML, CSS, vanilla JavaScript
+- Hosting: GitHub Pages (primary); Cloudflare Pages / Netlify fallback
+
+## Deploy
+
+The public repo is the GitHub Pages deploy target: copy the public static files from the source `career-seo-hub` repo (`index.html`, `styles.css`, `app.js`, `og-image.png`, `robots.txt`, `sitemap.xml`, `404.html`) into the repo root, leave the CV PDF in place, do not copy Cloudflare-only `_headers` or any private/tracker/audit files, then commit and push to `main` with Settings → Pages → Deploy from a branch (`main`, `/ (root)`).
+
+Full Google Search Console and analytics setup steps are in the source repo's `README.md`.
 
 ## Contact
 

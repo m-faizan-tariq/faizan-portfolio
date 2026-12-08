@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://m-faizan-tariq.github.io/faizan-portfolio/sitemap.xml
